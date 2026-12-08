@@ -1,5 +1,5 @@
 ConfigParser
-selenium==4.38.0
+selenium==4.54.0
 pytest
 nose2
 pytest-xdist
